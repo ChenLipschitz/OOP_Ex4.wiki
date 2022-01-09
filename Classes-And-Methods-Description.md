@@ -99,3 +99,33 @@ For more information:  https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 * plot_graph - Plots the graph.
         If the nodes have a position, the nodes will be placed there.
         Otherwise, they will be placed in a random but elegant manner.
+
+# **Button**
+
+This class represents the GUI class for the button object
+
+**Attributes:**
+* color (defined as white)
+* x
+* y
+* height
+* width
+* text
+
+**Methods:**
+* __init__ - Constructor
+* onTop - When the mouse stands on the button
+* draw - Draws buttons on the screen
+
+# **student_code**
+
+This class represents the GUI game, display the game
+
+**Methods:**
+* scale - draws buttons on the screen, relative to min and max screen dimensions
+* my_scale - Decorates scale with the correct values
+* draw_vertices - Draws the graph's vertices (=nodes) 
+* draw_edges - Draws the graph's edges
+* draw_agents - Draws the game's agents
+* draw_pokemons - Draws the game's pokemons
+* check_events - Checks the events type
