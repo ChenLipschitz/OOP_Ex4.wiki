@@ -129,3 +129,20 @@ This class represents the GUI game, display the game
 * draw_agents - Draws the game's agents
 * draw_pokemons - Draws the game's pokemons
 * check_events - Checks the events type
+
+# **main**
+
+This class represents the main class in the project
+
+**Methods:**
+* ListPokemons - Returns a list of pokemons
+* ListAgents - Returns a list of agents
+* load_graph - Load the graph from the json file
+* load_agents - Load agents to the game from the json file
+* load_pokemon - Load pokemons for the game from the json file
+* location_pokemon - Returns the pokemon's location by using the linear equation
+* shortest_path - Finds the shortest path from one node to another
+* shortest_path_dist - Auxiliary method, calculates distance for the shortest_path method
+* reset - Resets the nodes
+* Dijkstra - Represents the Dijkstra algorithm for finding the shortest paths between nodes in a graph
+* threeShortestPath - Returns the shortest path between 3 nodes
