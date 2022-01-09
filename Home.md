@@ -5,6 +5,6 @@ This project is based on our previous projects in the course.
 
 ## Here you can find the following information:
 * GUI Examples
-* Classes And Methods Description
+* [Classes And Methods Description](https://github.com/ChenLipschitz/OOP_Ex4/wiki/Classes-And-Methods-Description)
 * [How To Run](https://github.com/ChenLipschitz/OOP_Ex4/wiki/How-To-Run) The Project On Your Own Computer
 
