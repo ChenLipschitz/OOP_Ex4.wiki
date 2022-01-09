@@ -117,7 +117,7 @@ This class represents the GUI class for the button object
 * onTop - When the mouse stands on the button
 * draw - Draws buttons on the screen
 
-# **student_code**
+# **Student_code**
 
 This class represents the GUI game, display the game
 
@@ -130,7 +130,7 @@ This class represents the GUI game, display the game
 * draw_pokemons - Draws the game's pokemons
 * check_events - Checks the events type
 
-# **main**
+# **Main**
 
 This class represents the main class in the project
 
